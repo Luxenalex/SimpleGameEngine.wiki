@@ -1,1 +1,3 @@
 Welcome to the SimpleGameEngine wiki!
+
+[[Demo requirements]]
